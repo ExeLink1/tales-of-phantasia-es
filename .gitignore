@@ -1,0 +1,12 @@
+*.iso
+*.cso
+*.rom
+*.ppst
+*.sav
+*.xdelta
+*.apk
+*.exe
+.env
+*.keystore
+*.jks
+__pycache__/

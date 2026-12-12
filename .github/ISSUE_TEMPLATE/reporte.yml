@@ -1,0 +1,41 @@
+name: Reporte de error
+description: Informá una incidencia reproducible en alguna de las traducciones.
+title: "[Error] "
+labels: []
+body:
+  - type: dropdown
+    id: juego
+    attributes:
+      label: Juego
+      options:
+        - Narikiri Dungeon X
+        - Cross Edition
+        - Exelink Parches
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión exacta del parche
+      placeholder: STEP2523, STEP2522 o v1.0
+    validations:
+      required: true
+  - type: input
+    id: equipo
+    attributes:
+      label: Dispositivo y emulador o firmware
+      placeholder: PSP 3000 con ARK / PPSSPP Android 1.20.4
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué pasó y cómo se reproduce?
+      description: Incluí la ubicación, los pasos, el comportamiento esperado y lo que ocurrió. Si tenés, adjuntá capturas o una partida de prueba que no contenga información personal.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Datos adicionales
+      description: SHA-256 o CRC, trucos/plugins, si ocurre con la ISO original y otras observaciones. No compartas ROMs ni datos personales.
