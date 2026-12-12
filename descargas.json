@@ -12,13 +12,13 @@
     {
       "id": "narikiri",
       "titulo": "Tales of Phantasia: Narikiri Dungeon X",
-      "version": "STEP2523",
-      "tag": "narikiri-step2523",
+      "version": "v0.5",
+      "tag": "narikiri-v0.5",
       "parche": {
-        "archivo": "Narikiri-Dungeon-X-ES-STEP2523.xdelta",
+        "archivo": "Narikiri-Dungeon-X-ES-v0.5.xdelta",
         "bytes": 320244596,
         "sha256": "9FA7850F5ED26F9B81FD04ED11BD6377AFF18EAB396405F8BAEAB2852CC50CC5",
-        "url": "https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-step2523/Narikiri-Dungeon-X-ES-STEP2523.xdelta"
+        "url": "https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.5/Narikiri-Dungeon-X-ES-v0.5.xdelta"
       },
       "resultado": {
         "bytes": 1116188672,
@@ -28,13 +28,13 @@
     {
       "id": "cross",
       "titulo": "Tales of Phantasia: Cross Edition",
-      "version": "STEP2522",
-      "tag": "cross-step2522",
+      "version": "v0.5",
+      "tag": "cross-v0.5",
       "parche": {
-        "archivo": "Cross-Edition-ES-STEP2522.xdelta",
+        "archivo": "Cross-Edition-ES-v0.5.xdelta",
         "bytes": 17564084,
         "sha256": "3B4893FD7CAB503AD9127D67E163745C929EF0ECF30DD2936F14447DAD38845A",
-        "url": "https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/cross-step2522/Cross-Edition-ES-STEP2522.xdelta"
+        "url": "https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/cross-v0.5/Cross-Edition-ES-v0.5.xdelta"
       },
       "resultado": {
         "bytes": 351836160,

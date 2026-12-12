@@ -1,87 +1,121 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Exelink Studio — Tales of Phantasia en español" width="100%">
+  <img src="assets/hero.jpg" alt="Exelink Studio · Tales of Phantasia en español · dos ediciones PSP" width="100%">
 </p>
 
+<h3 align="center">Historias que acercan.</h3>
+<p align="center">Traducciones independientes al español latino, realizadas con pasión por los videojuegos.<br><em>Palabra por palabra. Partida por partida.</em></p>
 <p align="center">
-  <strong>Traducciones para PSP · Español latino · Parches descargables</strong><br>
-  <em>Palabra por palabra. Partida por partida.</em>
-</p>
-
-<p align="center">
-  <a href="#descargas"><b>↓ Descargar parches</b></a> &nbsp;·&nbsp;
-  <a href="#exelink-parches"><b>↓ Parcheador</b></a> &nbsp;·&nbsp;
-  <a href="CHANGELOG.md"><b>Historial</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/ExeLink1/tales-of-phantasia-es/issues"><b>Comunidad</b></a>
+  <a href="#descargas"><strong>↓ DESCARGAS</strong></a> &nbsp;·&nbsp;
+  <a href="#exelink-parches"><strong>PARCHEADOR</strong></a> &nbsp;·&nbsp;
+  <a href="CHANGELOG.md"><strong>NOVEDADES</strong></a> &nbsp;·&nbsp;
+  <a href="#comunidad"><strong>COMUNIDAD</strong></a> &nbsp;·&nbsp;
+  <a href="#apoya-exelink-studio"><strong>APOYAR</strong></a>
 </p>
 
 ---
 
-Bienvenidos al espacio oficial de **Exelink Studio** para nuestras traducciones al español de Tales of Phantasia. Un proyecto hecho con cariño por los videojuegos, sus personajes y las historias que nos acompañan.
-
 ## Descargas
 
-Elegí el juego que querés traducir. Ambos parches se aplican por separado a **la misma ISO japonesa original** de Narikiri Dungeon X (PSP), y generan una ISO independiente con carátula horizontal.
+**Dos aventuras, en tu idioma.** Cada juego se obtiene aplicando su parche a la misma ISO japonesa original de PSP. Las versiones actuales son **v0.5**.
 
-| Juego | Versión vigente | Descarga |
-| :--- | :---: | :--- |
-| **Tales of Phantasia: Narikiri Dungeon X** | **STEP2523** | [⬇ Descargar xdelta](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-step2523/Narikiri-Dungeon-X-ES-STEP2523.xdelta) · [Notas](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-step2523) |
-| **Tales of Phantasia: Cross Edition** | **STEP2522** | [⬇ Descargar xdelta](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/cross-step2522/Cross-Edition-ES-STEP2522.xdelta) · [Notas](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/cross-step2522) |
+### Tales of Phantasia: Narikiri Dungeon X
+
+[![Narikiri Dungeon X — v0.5 disponible](assets/narikiri-feature.jpg)](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.5)
+
+Acompañá a Dio y Mell en su aventura. La traducción conserva el contenido, los gráficos adaptados y el opening con subtítulos.
+
+**Novedades en v0.5:** apertura completa, sincronización de video corregida y nombre localizado en el emulador. Se mantiene la corrección anterior de Valhalla.
+
+[**⬇ Descargar parche v0.5 · 305,4 MiB**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.5/Narikiri-Dungeon-X-ES-v0.5.xdelta) &nbsp;·&nbsp; [Notas de la versión](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.5)
+
+### Tales of Phantasia: Cross Edition
+
+[![Cross Edition — v0.5 disponible](assets/cross-feature.jpg)](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/cross-v0.5)
+
+Disfrutá de la aventura de Cress y sus compañeros con menús, diálogos, técnicas y presentación en español.
+
+**Novedades en v0.5:** opening corregido, revisión de recursos de combate y mejoras previas en Venecia y la terminología PV/PT.
+
+[**⬇ Descargar parche v0.5 · 16,8 MiB**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/cross-v0.5/Cross-Edition-ES-v0.5.xdelta) &nbsp;·&nbsp; [Notas de la versión](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/cross-v0.5)
 
 > [!IMPORTANT]
-> Estos archivos son parches, no juegos completos. Necesitás una copia limpia de tu juego original japonés, en formato ISO (no CSO, ni una versión previamente traducida). No se incluyen ni se facilitan descargas de ROMs.
+> Estos archivos son parches, no juegos completos. Necesitás tu copia limpia de **Tales of Phantasia - Narikiri Dungeon X (Japan)** en formato ISO (ULJS00293). Los parches se aplican de forma independiente y generan cada juego con carátula horizontal. [Comprobar el original y el resultado](docs/INSTALACION.md#base-compatible-con-los-dos-parches).
+
+<details>
+<summary><strong>Ver capturas de las traducciones</strong></summary>
+<br>
+<table>
+  <tr>
+    <td align="center"><img src="assets/narikiri-preview.jpg" alt="Pantalla de título traducida de Narikiri Dungeon X" width="100%"><br><strong>Narikiri Dungeon X</strong></td>
+    <td align="center"><img src="assets/cross-preview.jpg" alt="Escena de Venecia en español de Cross Edition" width="100%"><br><strong>Cross Edition</strong></td>
+  </tr>
+</table>
+</details>
+
+---
 
 ## Exelink Parches
 
-Aplicá el parche en tu propio dispositivo con la herramienta del estudio. Es ligera, funciona localmente y no necesita subir tu juego a internet.
+[![Exelink Parches para Windows y Android](assets/patcher-feature.jpg)](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/exelink-parches-v1.0)
+
+Aplicá los parches con la herramienta propia del estudio. Es ligera, funciona sin conexión y conserva tu archivo original.
 
 | Plataforma | Requisitos | Descargar |
 | :--- | :--- | :--- |
-| **Windows** | x64, .NET Framework | [⬇ EXE portable — v1.0](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/exelink-parches-v1.0/Exelink-Parches-Windows-x64.exe) |
-| **Android** | Android 8.0 o posterior | [⬇ APK — v1.0](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/exelink-parches-v1.0/Exelink-Parches-Android.apk) |
+| **Windows** | x64 · .NET Framework | [**⬇ EXE portable**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/exelink-parches-v1.0/Exelink-Parches-Windows-x64.exe) |
+| **Android** | Android 8.0 o posterior | [**⬇ APK**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/exelink-parches-v1.0/Exelink-Parches-Android.apk) |
 
-### Cómo instalar
+### Instalar en tres pasos
 
-1. Tené a mano tu ISO japonesa original y descargá el parche del juego correspondiente.
-2. Abrí Exelink Parches y seleccioná la ISO original y el archivo `.xdelta`.
-3. En Windows, elegí un archivo de salida distinto y pulsá **Aplicar parche**. En Android, pulsá **Aplicar parche** y luego **Guardar resultado**.
-4. Abrí la ISO resultante en tu PSP o emulador.
+1. Descargá el parche de la edición que querés jugar.
+2. Seleccioná tu ISO japonesa limpia y el archivo xdelta en Exelink Parches.
+3. Aplicá y guardá una nueva ISO. Abrila en PSP o en tu emulador.
 
-[Guía completa de instalación, requisitos y huellas de verificación →](docs/INSTALACION.md)
+[**Guía completa de instalación**](docs/INSTALACION.md) · [Huellas SHA-256 de las descargas](SHA256SUMS.txt)
 
-## Sobre las traducciones
+---
 
-- Localización al español latino, con revisión de contexto, personajes y terminología.
-- Interfaces y gráficos adaptados: menús, avisos de batalla, rótulos y créditos.
-- Openings con subtítulos en español y japonés romanizado, y logotipos adaptados.
-- Revisión de textos, saltos de línea, etiquetas PV/PT y espacio de los cuadros de diálogo.
-- Depuración de incidencias comunicadas por la comunidad y comprobación de regresiones entre versiones.
+## Nuestro trabajo
 
-Nuestro objetivo es respetar la experiencia que hace especial a cada juego, no solo traducir palabras.
+La traducción merece respetar las emociones, las personalidades y los mundos que nos conquistaron.
 
-## Últimas mejoras
+- **Diálogos con contexto:** revisión de personajes, tono, terminología y espacio de cada cuadro.
+- **Identidad gráfica:** menús, mensajes de batalla, rótulos, logotipos y carátulas adaptados.
+- **Openings bilingües:** subtítulos en español y japonés romanizado, conservando la música original.
+- **Calidad y compatibilidad:** análisis de fallos, partidas de prueba y controles de integridad.
 
-| Narikiri Dungeon X — STEP2523 | Cross Edition — STEP2522 |
-| :--- | :--- |
-| Corrección del corte del opening; se conservan los subtítulos, el audio y el logo. | Corrección de la sincronización del opening y del transporte de video. |
-| Nombre legible en el emulador y corrección anterior de Valhalla conservada. | Correcciones de Venecia, siglas PV/PT y revisión del reporte de combate de Demitel. |
-| Reproducción comprobada con PPSSPP 2.0, 1.20.4 y 1.17.1. | Revisión de la transición de video y las cargas de combate; se conserva la carátula horizontal. |
-| [Ver changelog de Narikiri](CHANGELOG.md#narikiri-dungeon-x) | [Ver changelog de Cross](CHANGELOG.md#cross-edition) |
+## Novedades y versiones
 
-La compatibilidad depende del dispositivo y de la versión del emulador. Cuando una incidencia está pendiente de reproducirse en hardware real, lo indicamos en las notas; no damos por comprobado lo que todavía no pudimos probar.
+| Juego | Actual | Cambios |
+| :--- | :---: | :--- |
+| Narikiri Dungeon X | **v0.5** | [Historial de Narikiri](CHANGELOG.md#narikiri-dungeon-x) |
+| Cross Edition | **v0.5** | [Historial de Cross](CHANGELOG.md#cross-edition) |
+| Exelink Parches | **v1.0** | [Historial del parcheador](CHANGELOG.md#exelink-parches) |
+
+Las versiones v0.1–v0.4 registran la evolución del proyecto; v0.5 es la edición disponible. Cada nueva publicación detallará lo añadido, corregido, mejorado y comprobado, y las pruebas todavía pendientes de realizar.
+
+[**Ver todas las publicaciones**](https://github.com/ExeLink1/tales-of-phantasia-es/releases) · [Changelog completo](CHANGELOG.md)
 
 ## Comunidad
 
-Gracias por apoyar este proyecto. Si encontrás un error, una frase mejorable o una sugerencia, tu experiencia es valiosa para futuras actualizaciones.
+Tu experiencia ayuda a mejorar los juegos. Si encontrás un problema o una frase que pueda mejorarse, contanos dónde sucede.
 
-- [Reportar un error](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=reporte.yml)
-- [Enviar una sugerencia](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=sugerencia.yml)
-- [Ver todas las versiones](https://github.com/ExeLink1/tales-of-phantasia-es/releases)
-- [Historial detallado de cambios](CHANGELOG.md)
+[**Reportar un error**](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=reporte.yml) &nbsp;·&nbsp; [**Proponer una mejora**](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=sugerencia.yml)
 
-## Créditos
+## Apoya Exelink Studio
 
-**Localización, revisión e implementación:** Exelink Studio. Gracias a las personas que comparten sus partidas, reportes y recomendaciones para mejorar los parches.
+Si disfrutás de estos proyectos y querés apoyar el trabajo del estudio, próximamente habrá un enlace oficial de aportes voluntarios. Las traducciones y el parcheador seguirán disponibles de forma gratuita. También podés ayudarnos compartiendo el proyecto, probando los parches y enviando reportes.
 
-Proyecto de traducción de fans, no afiliado a los titulares de la franquicia. Tales of Phantasia y sus marcas pertenecen a sus respectivos titulares. Este repositorio distribuye únicamente archivos de parche y las herramientas propias del estudio.
+[Acerca de los aportes](docs/APOYAR.md) · [Compartir este repositorio](https://github.com/ExeLink1/tales-of-phantasia-es)
 
-<p align="center"><strong>EXELINK STUDIO</strong> · Historias que acercan</p>
+---
+
+<p align="center">
+  <img src="assets/brand-mark.jpg" alt="Exelink Studio" width="150"><br>
+  <strong>EXELINK STUDIO</strong><br>
+  <em>Que vivan los videojuegos y las historias que nos brindan.</em>
+</p>
+
+**Créditos:** Localización, revisión e implementación por Exelink Studio. Gracias a las personas que comparten sus experiencias y reportes para mejorar las traducciones.
+
+Proyecto de traducción de fans, no afiliado a los titulares de la franquicia. Las marcas y personajes pertenecen a sus respectivos titulares. Este repositorio distribuye parches y herramientas del estudio, no juegos completos.

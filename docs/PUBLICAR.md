@@ -1,34 +1,31 @@
 # Publicar una nueva versión
 
-Esta guía es para el mantenimiento de Exelink Studio.
+El changelog usa la numeración pública que aparece en el menú de los juegos: v0.1, v0.2, ... v0.5, etc. El parcheador tiene su propia numeración.
 
-1. Generar un parche de diferencia contra la ISO japonesa limpia indicada en la guía de instalación. No publicar imágenes de disco originales ni traducidas.
-2. Usar VCDIFF sin compresión secundaria, con ventanas de destino de hasta 16 MiB y comprobación Adler-32.
-3. Aplicar el parche al original con el EXE de Exelink Parches y comparar el SHA-256 de la ISO resultante contra la compilación que se pretende distribuir. Repetir con el motor Java de Android cuando esté disponible.
-4. Pasar las pruebas de calidad pertinentes, en especial en los recursos que cambiaron. Si se modificó un opening, reproducirlo íntegramente con diferentes versiones de PPSSPP; confirmar hardware real cuando sea posible.
-5. Crear una publicación (Release) con una etiqueta independiente por juego: `narikiri-stepNNNN`, `cross-stepNNNN`, o `exelink-parches-vN.N` para las herramientas.
-6. Adjuntar el parche o ejecutable y su lista SHA-256. Escribir las notas con el modelo siguiente, indicando solo las pruebas realmente realizadas.
-7. Actualizar README, CHANGELOG, manifiesto de descargas y las huellas de verificación después de probar los enlaces públicos.
-
-Llamar a una versión «vigente» no significa que esté libre de todo error. Conservar el historial y responder a reportes con datos verificables.
+1. Generar el parche de diferencia contra la ISO japonesa limpia indicada en la guía de instalación. No publicar imágenes de disco originales ni traducidas.
+2. Usar VCDIFF sin compresión secundaria, ventanas de hasta 16 MiB y comprobación Adler-32.
+3. Verificar el parche con el EXE de Exelink Parches y el motor Java de Android, comprobando SHA-256 del resultado.
+4. Ejecutar las pruebas de calidad pertinentes. Si cambió el opening, reproducirlo íntegramente con distintas versiones de PPSSPP; comprobar PSP física/NX cuando estén disponibles.
+5. Publicar con la numeración de versión del menú. Usar etiquetas separadas: meramente como ejemplo, `narikiri-v0.6`, `cross-v0.6` y `exelink-parches-v1.1`.
+6. Adjuntar el archivo xdelta con el nombre del juego y su versión. Registrar las huellas SHA-256 del original, parche y resultado.
+7. Actualizar README, CHANGELOG, descargas.json, SHA256SUMS y las notas. Verificar los enlaces públicos y no publicar una mejora como comprobada si aún falta probarla.
 
 ## Plantilla de notas
 
 ### Añadido
-- Características nuevas.
+- Funciones y características nuevas.
 
 ### Mejorado
-- Ajustes de traducción, estilo o presentación.
+- Ajustes de traducción, presentación o rendimiento.
 
 ### Corregido
-- Problemas reparados y cómo reproducir el resultado.
+- Problemas resueltos, con el contexto necesario.
 
 ### Comprobado
-- Entornos probados, controles de integridad, partidas o recorridos revisados.
+- Plataformas, pruebas, recursos y recorridos verificados.
 
 ### Pendiente
-- Entornos o incidencias todavía sin validar.
+- Incidencias o entornos aún no validados.
 
 ### Descarga
-- Nombre y tamaño del parche.
-- SHA-256 del original, parche y resultado.
+- Nombre de archivo, tamaño y huellas SHA-256.
