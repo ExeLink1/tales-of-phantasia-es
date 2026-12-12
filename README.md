@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="Exelink Studio · Tales of Phantasia en español · dos ediciones PSP" width="100%">
+  <img src="assets/hero-v06.jpg" alt="Exelink Studio · Tales of Phantasia en español · dos ediciones PSP" width="100%">
 </p>
 
 <h3 align="center">Historias que acercan.</h3>
@@ -9,24 +9,24 @@
   <a href="#exelink-parches"><strong>PARCHEADOR</strong></a> &nbsp;·&nbsp;
   <a href="CHANGELOG.md"><strong>NOVEDADES</strong></a> &nbsp;·&nbsp;
   <a href="#comunidad"><strong>COMUNIDAD</strong></a> &nbsp;·&nbsp;
-  <a href="#apoya-exelink-studio"><strong>APOYAR</strong></a>
+  <a href="https://ko-fi.com/exelink_studio"><strong>☕ APOYAR EN KO-FI</strong></a>
 </p>
 
 ---
 
 ## Descargas
 
-**Dos aventuras, en tu idioma.** Cada juego se obtiene aplicando su parche a la misma ISO japonesa original de PSP. Las versiones actuales son **v0.5**.
+**Dos aventuras, en tu idioma.** Cada juego se obtiene aplicando su parche a la misma ISO japonesa original de PSP. Las versiones actuales son **Narikiri v0.6** y **Cross Edition v0.5**.
 
 ### Tales of Phantasia: Narikiri Dungeon X
 
-[![Narikiri Dungeon X — v0.5 disponible](assets/narikiri-feature.jpg)](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.5)
+[![Narikiri Dungeon X — v0.6 disponible](assets/narikiri-v06-feature.jpg)](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.6)
 
 Acompañá a Dio y Mell en su aventura. La traducción conserva el contenido, los gráficos adaptados y el opening con subtítulos.
 
-**Novedades en v0.5:** apertura completa, sincronización de video corregida y nombre localizado en el emulador. Se mantiene la corrección anterior de Valhalla.
+**Novedades en v0.6:** siete tutoriales adaptados, créditos y elenco localizados, revisión de ayudas de combate y rótulos del inventario. Se mantienen las correcciones de apertura y Valhalla.
 
-[**⬇ Descargar parche v0.5 · 305,4 MiB**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.5/Narikiri-Dungeon-X-ES-v0.5.xdelta) &nbsp;·&nbsp; [Notas de la versión](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.5)
+[**⬇ Descargar parche v0.6 · 306,0 MiB**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.6/Narikiri-Dungeon-X-ES-v0.6.xdelta) &nbsp;·&nbsp; [Notas de la versión](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.6)
 
 ### Tales of Phantasia: Cross Edition
 
@@ -88,11 +88,11 @@ La traducción merece respetar las emociones, las personalidades y los mundos qu
 
 | Juego | Actual | Cambios |
 | :--- | :---: | :--- |
-| Narikiri Dungeon X | **v0.5** | [Historial de Narikiri](CHANGELOG.md#narikiri-dungeon-x) |
+| Narikiri Dungeon X | **v0.6** | [Historial de Narikiri](CHANGELOG.md#narikiri-dungeon-x) |
 | Cross Edition | **v0.5** | [Historial de Cross](CHANGELOG.md#cross-edition) |
 | Exelink Parches | **v1.0** | [Historial del parcheador](CHANGELOG.md#exelink-parches) |
 
-Las versiones v0.1–v0.4 registran la evolución del proyecto; v0.5 es la edición disponible. Cada nueva publicación detallará lo añadido, corregido, mejorado y comprobado, y las pruebas todavía pendientes de realizar.
+Las versiones v0.1–v0.4 registran la evolución del proyecto; Narikiri v0.6 y Cross Edition v0.5 son las publicaciones vigentes. Cada nueva publicación detallará lo añadido, corregido, mejorado y comprobado, y las pruebas todavía pendientes de realizar.
 
 [**Ver todas las publicaciones**](https://github.com/ExeLink1/tales-of-phantasia-es/releases) · [Changelog completo](CHANGELOG.md)
 
@@ -104,9 +104,9 @@ Tu experiencia ayuda a mejorar los juegos. Si encontrás un problema o una frase
 
 ## Apoya Exelink Studio
 
-Si disfrutás de estos proyectos y querés apoyar el trabajo del estudio, próximamente habrá un enlace oficial de aportes voluntarios. Las traducciones y el parcheador seguirán disponibles de forma gratuita. También podés ayudarnos compartiendo el proyecto, probando los parches y enviando reportes.
+Si disfrutás de estos proyectos y querés apoyar el trabajo del estudio, podés hacerlo a través de nuestra página oficial de Ko-fi. Las traducciones y el parcheador seguirán disponibles de forma gratuita. También podés ayudarnos compartiendo el proyecto, probando los parches y enviando reportes.
 
-[Acerca de los aportes](docs/APOYAR.md) · [Compartir este repositorio](https://github.com/ExeLink1/tales-of-phantasia-es)
+[**☕ Apoyar en Ko-fi**](https://ko-fi.com/exelink_studio) · [Acerca de los aportes](docs/APOYAR.md) · [Compartir este repositorio](https://github.com/ExeLink1/tales-of-phantasia-es)
 
 ---
 

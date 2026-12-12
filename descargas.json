@@ -12,17 +12,17 @@
     {
       "id": "narikiri",
       "titulo": "Tales of Phantasia: Narikiri Dungeon X",
-      "version": "v0.5",
-      "tag": "narikiri-v0.5",
+      "version": "v0.6",
+      "tag": "narikiri-v0.6",
       "parche": {
-        "archivo": "Narikiri-Dungeon-X-ES-v0.5.xdelta",
-        "bytes": 320244596,
-        "sha256": "9FA7850F5ED26F9B81FD04ED11BD6377AFF18EAB396405F8BAEAB2852CC50CC5",
-        "url": "https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.5/Narikiri-Dungeon-X-ES-v0.5.xdelta"
+        "archivo": "Narikiri-Dungeon-X-ES-v0.6.xdelta",
+        "bytes": 320885557,
+        "sha256": "5E2239576C107D108A9810B790254023248F81B0CCC0E64D09AEA40B556E2986",
+        "url": "https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.6/Narikiri-Dungeon-X-ES-v0.6.xdelta"
       },
       "resultado": {
         "bytes": 1116188672,
-        "sha256": "7D984A04D4F28BE059C9C08B30A4DF890C0BD4F1382918E9A02AC674AE6BE459"
+        "sha256": "F0C72F2153AAE7551FEE0C0CD35163A1F63DF6AA6219D040609EA70AD62D8872"
       }
     },
     {

@@ -27,7 +27,7 @@ Aunque el nombre del archivo puede variar, el tamaño y la huella deben coincidi
 ## Verificar el resultado
 | ISO generada | Tamaño | SHA-256 |
 | :--- | ---: | :--- |
-| Narikiri Dungeon X v0.5 | 1.116.188.672 bytes | `7D984A04D4F28BE059C9C08B30A4DF890C0BD4F1382918E9A02AC674AE6BE459` |
+| Narikiri Dungeon X v0.6 | 1.116.188.672 bytes | `F0C72F2153AAE7551FEE0C0CD35163A1F63DF6AA6219D040609EA70AD62D8872` |
 | Cross Edition v0.5 | 351.836.160 bytes | `4AEF970518333792C4100422D317789240950B76C32C34D0C68513F0A7C1DBA0` |
 
 En Windows podés comprobar SHA-256 con PowerShell:

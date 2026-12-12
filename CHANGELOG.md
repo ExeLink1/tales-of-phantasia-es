@@ -2,11 +2,32 @@
 
 **Exelink Studio · Tales of Phantasia en español**
 
-Las versiones históricas fueron numeradas retrospectivamente para ordenar las etapas de desarrollo. No representan descargas independientes si no se especifica. **v0.5** de ambos juegos es la versión vigente. Las próximas actualizaciones tendrán numeración de versión y notas de lanzamiento.
+Las versiones históricas fueron numeradas retrospectivamente para ordenar las etapas de desarrollo. No representan descargas independientes si no se especifica. **Narikiri v0.6** y **Cross Edition v0.5** son las versiones vigentes. Las próximas actualizaciones tendrán numeración de versión y notas de lanzamiento.
 
 ## Narikiri Dungeon X
 
-### v0.5 — Disponible · 12/12/2026
+### v0.6 — Disponible · 12/12/2026
+[Descargar y ver publicación](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.6)
+
+**Añadido**
+- Siete imágenes explicativas del tutorial del armario y los menús adaptadas al español.
+- Créditos de apertura/prólogo y elenco de 17 personajes con sus actores de voz localizados.
+- Revisión de 30 gráficos únicos de ayuda, avisos, rótulos y tarjetas; 31 imágenes si se cuenta la copia de Proyecto PHANTASIA.
+
+**Mejorado y corregido**
+- Corrección de la P ornamental de «Proyecto PHANTASIA» en sus dos bancos, y versión del menú actualizada a 0.6.
+- Adaptación de avisos naranjas de inventario, etiquetas de cámara, objetivos, resultados y ayudas de combate; SEMIAUTO y AUTO conservados como estaban.
+- Conservación de posiciones, transparencia, formatos, paletas y tamaños descomprimidos nativos, sin aumentar la memoria requerida por los bancos nuevos.
+- Opening subtitulado, corrección de Valhalla, nombre localizado y carátula horizontal sin cambios respecto de v0.5.
+
+**Comprobado**
+- 2.116 entradas de recursos, dos árboles ISO, 1.889 archivos CAB descomprimidos, 18 cargas de combate válidas y cero errores de auditoría.
+- Cuatro pruebas del descompresor nativo de PSP sobre los bancos modificados y 20 pruebas de regresión de Valhalla.
+- El nuevo parche reconstruye exactamente la ISO validada con xdelta3 y Exelink Parches para Windows.
+- **Pendiente:** pruebas directas de juego de v0.6 en PSP física, PPSSPP NX y otros dispositivos, y prueba del APK instalado en Android. No se garantiza ausencia absoluta de errores.
+
+
+### v0.5 — Versión anterior · 12/12/2026
 [Descargar y ver publicación](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.5)
 
 **Corregido y mejorado**
