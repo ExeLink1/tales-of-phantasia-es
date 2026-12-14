@@ -128,7 +128,11 @@ Las versiones v0.1–v0.4 registran la evolución del proyecto; Narikiri v0.6 y 
 
 ## Comunidad
 
-Tu experiencia ayuda a mejorar los juegos. Si encontrás un problema o una frase que pueda mejorarse, contanos dónde sucede.
+Si encontrás un error, contanos en qué parte del juego ocurre y qué pasos seguiste. Si es una frase que se puede mejorar, indicá quién la dice y en qué escena.
+
+**¿Tenés una partida guardada justo antes del error?** Adjuntala en formato ZIP al reporte y contanos qué hacer después de cargarla. Así podemos reproducir el problema y comprobar la corrección en esa misma escena.
+
+[Cómo encontrar y adjuntar tu partida](docs/INSTALACION.md#adjuntar-una-partida) · El archivo será público. Compartí solo esa partida, sin datos personales ni la ISO.
 
 [**Reportar un error**](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=reporte.yml) &nbsp;·&nbsp; [**Proponer una mejora**](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=sugerencia.yml)
 

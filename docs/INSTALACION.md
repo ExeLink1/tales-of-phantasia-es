@@ -53,3 +53,14 @@ Los parches se distribuyen en formato xdelta/VCDIFF sin compresión secundaria, 
 Para obtener otra versión, descargá su parche y aplicalo nuevamente a la **ISO japonesa limpia**. Conservá tus partidas normales guardadas dentro de PSP/SAVEDATA y hacé una copia de seguridad. No se garantiza que un estado rápido del emulador creado con una compilación anterior sea compatible: cargá desde el menú Continuar siempre que sea posible.
 
 Si la aplicación informa que el archivo no coincide o el emulador detecta un fallo, no fuerces el archivo. Confirmá los hashes, desactivá trucos/plugins y reportá el dispositivo y los pasos para reproducir el problema.
+
+## Adjuntar una partida
+
+Si el error ocurre durante el juego, nos ayuda mucho recibir una partida guardada **justo antes del fallo**. Así podemos repetir tus pasos y probar la corrección. Si no tenés una partida a mano, igual podés [reportar el error](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=reporte.yml).
+
+1. **Buscá el guardado.** En PSP o PPSSPP, abrí `PSP/SAVEDATA` y buscá la carpeta de esa partida. El nombre empieza por `ULJS00293`. Si hay varias, compará la fecha y la hora con las del menú **Continuar**.
+2. **Prepará el ZIP.** Comprimí una copia de esa carpeta completa, con todos sus archivos. Conservá el original. Si solo tenés un guardado rápido de PPSSPP, comprimí el archivo `.ppst` correspondiente de `PSP/PPSSPP_STATE` e indicá la versión exacta del emulador.
+3. **Revisá el contenido antes de subirlo.** El reporte y sus adjuntos serán públicos. Dejá fuera la ISO, las demás partidas y cualquier dato personal.
+4. **[Abrí el formulario de error](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=reporte.yml)** y adjuntá el ZIP de hasta 25 MB en **Partida guardada antes del error**. Indicá qué hacer después de cargarla, por ejemplo, a qué lugar entrar o con qué personaje hablar.
+
+Si no encontrás la carpeta, consultá [dónde guarda las partidas PPSSPP](https://www.ppsspp.org/docs/troubleshooting/my-saves-wont-load/).
