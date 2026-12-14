@@ -1,4 +1,6 @@
-# Guía de instalación
+# Cómo instalar los parches de Tales of Phantasia en español para PSP y PPSSPP
+
+Para jugar **Narikiri Dungeon X** o **Cross Edition** en español latino, descargá el parche de [Exelink Studio](https://github.com/ExeLink1/tales-of-phantasia-es) que corresponda y aplicalo en Windows o Android. Después podés pasar la ISO resultante a tu PSP o abrirla en PPSSPP.
 
 ## Base compatible con los dos parches
 

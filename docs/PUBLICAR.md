@@ -9,6 +9,7 @@ El changelog usa la numeración pública que aparece en el menú de los juegos: 
 5. Publicar con la numeración de versión del menú. Usar etiquetas separadas: meramente como ejemplo, `narikiri-v0.6`, `cross-v0.6` y `exelink-parches-v1.1`.
 6. Adjuntar el archivo xdelta con el nombre del juego y su versión. Registrar las huellas SHA-256 del original, parche y resultado.
 7. Actualizar README, CHANGELOG, descargas.json, SHA256SUMS y las notas. Verificar los enlaces públicos y no publicar una mejora como comprobada si aún falta probarla.
+8. Usar el título completo del juego seguido de «en español» y su versión en GitHub Releases. Abrir las notas con una breve descripción del parche y un enlace al [proyecto de Exelink Studio](https://github.com/ExeLink1/tales-of-phantasia-es) para que quien llegue desde un buscador pueda encontrar las dos traducciones.
 
 ## Plantilla de notas
 

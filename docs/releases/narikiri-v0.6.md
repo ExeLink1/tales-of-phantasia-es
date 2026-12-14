@@ -1,4 +1,6 @@
-# Narikiri Dungeon X · v0.6
+# Tales of Phantasia: Narikiri Dungeon X en español · v0.6
+
+Con este parche de [Exelink Studio](https://github.com/ExeLink1/tales-of-phantasia-es) podés jugar la aventura de Dio y Mell en español latino en PSP y PPSSPP. Incluye diálogos, menús, ayudas de combate y la apertura subtitulada.
 
 ![Narikiri Dungeon X v0.6 en español](https://github.com/ExeLink1/tales-of-phantasia-es/raw/main/assets/narikiri-v06-feature.jpg)
 

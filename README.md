@@ -2,8 +2,11 @@
   <img src="assets/hero-v06.jpg" alt="Exelink Studio · Tales of Phantasia en español · dos ediciones PSP" width="100%">
 </p>
 
-<h3 align="center">Historias que acercan.</h3>
-<p align="center">Traducciones independientes al español latino, realizadas con pasión por los videojuegos.<br><em>Palabra por palabra. Partida por partida.</em></p>
+<h1 align="center">Exelink Studio · Tales of Phantasia en español</h1>
+<p align="center">
+  Descargá gratis los parches de traducción al español latino de <a href="#tales-of-phantasia-narikiri-dungeon-x-en-español"><strong>Narikiri Dungeon X</strong></a> y <a href="#tales-of-phantasia-cross-edition-en-español"><strong>Cross Edition</strong></a> para PSP y PPSSPP.<br>
+  <em>Palabra por palabra. Partida por partida.</em>
+</p>
 <p align="center">
   <a href="#descargas"><strong>↓ DESCARGAS</strong></a> &nbsp;·&nbsp;
   <a href="#capturas-del-juego"><strong>CAPTURAS</strong></a> &nbsp;·&nbsp;
@@ -17,7 +20,7 @@
 
 ## Descargas
 
-**Dos aventuras, en tu idioma.** Las versiones actuales son **Narikiri v0.6** y **Cross Edition v0.5**.
+¿Buscás la historia de **Dio y Mell**? Elegí **Narikiri Dungeon X v0.6**. Para jugar la aventura de **Cress y Mint** en su versión de PSP, elegí **Cross Edition v0.5**.
 
 ### Antes de empezar: una sola ISO original, dos juegos independientes
 
@@ -35,23 +38,27 @@ Elegí cuál querés jugar y aplicá **únicamente su parche** al mismo archivo 
 
 No apliques un parche encima del otro ni sobre una ISO ya traducida. Conservá siempre el original. [Verificar la ISO base y seguir la guía de instalación](docs/INSTALACION.md#base-compatible-con-los-dos-parches).
 
-### Tales of Phantasia: Narikiri Dungeon X
+<a name="tales-of-phantasia-narikiri-dungeon-x"></a>
+
+### Tales of Phantasia: Narikiri Dungeon X en español
 
 [![Narikiri Dungeon X — v0.6 disponible](assets/narikiri-v06-feature.jpg)](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.6)
 
-Acompañá a Dio y Mell en su aventura. La traducción conserva el contenido, los gráficos adaptados y el opening con subtítulos.
+En **Narikiri Dungeon X (NDX)**, Dio y Mell cambian de traje para aprender habilidades y afrontar los combates. El parche traduce los diálogos, los menús y las ayudas de batalla. También incluye subtítulos para la canción de apertura.
 
-**Novedades en v0.6:** siete tutoriales adaptados, créditos y elenco localizados, revisión de ayudas de combate y rótulos del inventario. Se mantienen las correcciones de apertura y Valhalla.
+**En la v0.6** adaptamos siete imágenes de los tutoriales, tradujimos los créditos y la presentación del elenco, y revisamos los rótulos del inventario. Se mantienen las correcciones de la introducción y de Valhalla.
 
 [**⬇ Descargar parche v0.6 · 306,0 MiB**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.6/Narikiri-Dungeon-X-ES-v0.6.xdelta) &nbsp;·&nbsp; [Notas de la versión](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/narikiri-v0.6)
 
-### Tales of Phantasia: Cross Edition
+<a name="tales-of-phantasia-cross-edition"></a>
+
+### Tales of Phantasia: Cross Edition en español
 
 [![Cross Edition — v0.5 disponible](assets/cross-feature.jpg)](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/cross-v0.5)
 
-Disfrutá de la aventura de Cress y sus compañeros con menús, diálogos, técnicas y presentación en español.
+El disco japonés de Narikiri Dungeon X también incluye **Cross Edition**, la versión para PSP de la aventura original de Cress y sus compañeros. Con este parche podés iniciar Cross Edition directamente y jugar con los diálogos, menús y técnicas en español.
 
-**Novedades en v0.5:** opening corregido, revisión de recursos de combate y mejoras previas en Venecia y la terminología PV/PT.
+**En la v0.5** corregimos la sincronización del video de apertura y revisamos los recursos de combate. Esta versión incluye la corrección del bloqueo en la armería de Venecia y los cambios de HP y TP a PV y PT.
 
 [**⬇ Descargar parche v0.5 · 16,8 MiB**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/cross-v0.5/Cross-Edition-ES-v0.5.xdelta) &nbsp;·&nbsp; [Notas de la versión](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/cross-v0.5)
 

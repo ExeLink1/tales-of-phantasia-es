@@ -1,6 +1,9 @@
+# Tales of Phantasia: Cross Edition en español · v0.5
+
+Este parche de [Exelink Studio](https://github.com/ExeLink1/tales-of-phantasia-es) traduce al español latino la aventura de Cress y Mint para PSP y PPSSPP. Podés iniciar Cross Edition directamente desde su propia ISO.
+
 ![Tales of Phantasia: Cross Edition](../../assets/cross-feature.jpg)
 
-# Cross Edition · v0.5
 ## Corregido y mejorado
 - Se reconstruyó el transporte del opening y la sincronización respetando la estructura original de PSP.
 - Conserva subtítulos, audio y carátula horizontal.
