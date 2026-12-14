@@ -2,7 +2,9 @@
 
 ## Base compatible con los dos parches
 
-Usá una copia limpia de **Tales of Phantasia - Narikiri Dungeon X (Japan)** para PSP (disco ULJS00293), que contiene los dos juegos. No uses un archivo CSO ni uno ya parcheado.
+**Una sola ISO original para los dos juegos.** Usá tu copia limpia de **Tales of Phantasia - Narikiri Dungeon X (Japan)** para PSP (disco ULJS00293). La edición japonesa incluye Narikiri Dungeon X y Tales of Phantasia: Cross Edition; por eso **los dos parches usan exactamente el mismo archivo original**.
+
+No necesitás una ROM japonesa distinta de Cross Edition, ni tenés que aplicar los parches uno encima del otro. No uses un archivo CSO ni una ISO ya modificada.
 
 | Característica | Valor |
 | :--- | :--- |
@@ -10,7 +12,16 @@ Usá una copia limpia de **Tales of Phantasia - Narikiri Dungeon X (Japan)** par
 | Tamaño exacto | 1.171.161.088 bytes |
 | SHA-256 | `C77F8B5C53531471FBE6E770AC623C1B1470A88F2C21341821139002906AD137` |
 
-Aunque el nombre del archivo puede variar, el tamaño y la huella deben coincidir. Los dos parches se aplican a esa ISO limpia de manera independiente; no se aplica el de Cross sobre el de Narikiri, ni viceversa.
+Aunque el nombre del archivo puede variar, el tamaño y la huella deben coincidir.
+
+### Elegí el juego que querés obtener
+
+| Archivo de entrada | Parche | Nombre de salida sugerido |
+| :--- | :--- | :--- |
+| ISO japonesa original ULJS00293 | [`Narikiri-Dungeon-X-ES-v0.6.xdelta`](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.6/Narikiri-Dungeon-X-ES-v0.6.xdelta) | `Narikiri Dungeon X ES v0.6.iso` |
+| ISO japonesa original ULJS00293 | [`Cross-Edition-ES-v0.5.xdelta`](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/cross-v0.5/Cross-Edition-ES-v0.5.xdelta) | `Cross Edition ES v0.5.iso` |
+
+**Para tener ambos juegos:** aplicá Narikiri al original, guardá su ISO y luego elegí de nuevo el original japonés (no el resultado de Narikiri). Aplicá Cross y guardalo con otro nombre. Cada parche produce una ISO independiente. No sobrescribas la base ni combines parches.
 
 ### Windows
 1. Descargá el archivo EXE portable y el xdelta elegido en [Releases](https://github.com/ExeLink1/tales-of-phantasia-es/releases).

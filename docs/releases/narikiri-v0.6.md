@@ -23,7 +23,7 @@
 
 ## Descargar y aplicar
 
-Descargá `Narikiri-Dungeon-X-ES-v0.6.xdelta` (306,0 MiB). Aplicalo directamente a tu **ISO japonesa limpia** (ULJS00293), nunca encima de una versión traducida.
+Descargá `Narikiri-Dungeon-X-ES-v0.6.xdelta` (306,0 MiB). Aplicalo directamente a tu **ISO japonesa limpia de Tales of Phantasia - Narikiri Dungeon X (Japan)** (ULJS00293). Es el mismo original que utiliza el parche de Cross Edition. Este parche genera solamente Narikiri en español; para obtener Cross, volvé a seleccionar la ISO japonesa original y aplicá su parche por separado.
 
 - SHA-256 del original: `C77F8B5C53531471FBE6E770AC623C1B1470A88F2C21341821139002906AD137`
 - SHA-256 del parche: `5E2239576C107D108A9810B790254023248F81B0CCC0E64D09AEA40B556E2986`

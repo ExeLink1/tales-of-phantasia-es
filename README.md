@@ -6,6 +6,7 @@
 <p align="center">Traducciones independientes al español latino, realizadas con pasión por los videojuegos.<br><em>Palabra por palabra. Partida por partida.</em></p>
 <p align="center">
   <a href="#descargas"><strong>↓ DESCARGAS</strong></a> &nbsp;·&nbsp;
+  <a href="#capturas-del-juego"><strong>CAPTURAS</strong></a> &nbsp;·&nbsp;
   <a href="#exelink-parches"><strong>PARCHEADOR</strong></a> &nbsp;·&nbsp;
   <a href="CHANGELOG.md"><strong>NOVEDADES</strong></a> &nbsp;·&nbsp;
   <a href="#comunidad"><strong>COMUNIDAD</strong></a> &nbsp;·&nbsp;
@@ -16,7 +17,23 @@
 
 ## Descargas
 
-**Dos aventuras, en tu idioma.** Cada juego se obtiene aplicando su parche a la misma ISO japonesa original de PSP. Las versiones actuales son **Narikiri v0.6** y **Cross Edition v0.5**.
+**Dos aventuras, en tu idioma.** Las versiones actuales son **Narikiri v0.6** y **Cross Edition v0.5**.
+
+### Antes de empezar: una sola ISO original, dos juegos independientes
+
+> [!IMPORTANT]
+> **Solo necesitás una ROM original:** la ISO japonesa limpia de **Tales of Phantasia - Narikiri Dungeon X (Japan)** para PSP (ULJS00293). Ese disco contiene los dos juegos. No hace falta buscar una ISO original diferente de Cross Edition.
+
+Elegí cuál querés jugar y aplicá **únicamente su parche** al mismo archivo original:
+
+| ISO de entrada (la misma para ambos) | Parche que tenés que aplicar | Juego que obtenés |
+| :--- | :--- | :--- |
+| ISO japonesa original (ULJS00293) | [**Narikiri Dungeon X v0.6**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/narikiri-v0.6/Narikiri-Dungeon-X-ES-v0.6.xdelta) | Narikiri Dungeon X en español (ISO independiente) |
+| ISO japonesa original (ULJS00293) | [**Cross Edition v0.5**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/cross-v0.5/Cross-Edition-ES-v0.5.xdelta) | Cross Edition en español (ISO independiente) |
+
+**¿Querés tener los dos juegos?** Aplicá el parche de Narikiri a tu ISO original y guardá el resultado. Después volvé a seleccionar **la misma ISO japonesa sin modificar**, aplicá el parche de Cross Edition y guardá el otro resultado con un nombre distinto. Tendrás dos ISO en español listas para abrir en PSP o PPSSPP.
+
+No apliques un parche encima del otro ni sobre una ISO ya traducida. Conservá siempre el original. [Verificar la ISO base y seguir la guía de instalación](docs/INSTALACION.md#base-compatible-con-los-dos-parches).
 
 ### Tales of Phantasia: Narikiri Dungeon X
 
@@ -38,19 +55,32 @@ Disfrutá de la aventura de Cress y sus compañeros con menús, diálogos, técn
 
 [**⬇ Descargar parche v0.5 · 16,8 MiB**](https://github.com/ExeLink1/tales-of-phantasia-es/releases/download/cross-v0.5/Cross-Edition-ES-v0.5.xdelta) &nbsp;·&nbsp; [Notas de la versión](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/cross-v0.5)
 
-> [!IMPORTANT]
-> Estos archivos son parches, no juegos completos. Necesitás tu copia limpia de **Tales of Phantasia - Narikiri Dungeon X (Japan)** en formato ISO (ULJS00293). Los parches se aplican de forma independiente y generan cada juego con carátula horizontal. [Comprobar el original y el resultado](docs/INSTALACION.md#base-compatible-con-los-dos-parches).
+Estos archivos son **parches xdelta**, no juegos completos. Cada resultado conserva su carátula horizontal.
 
-<details>
-<summary><strong>Ver capturas de las traducciones</strong></summary>
-<br>
+---
+
+## Capturas del juego
+
+Capturas reales de las versiones actuales: **Narikiri Dungeon X v0.6** y **Cross Edition v0.5**. Capturas tomadas directamente en PPSSPP de los menús en español.
+
 <table>
   <tr>
-    <td align="center"><img src="assets/narikiri-preview.jpg" alt="Pantalla de título traducida de Narikiri Dungeon X" width="100%"><br><strong>Narikiri Dungeon X</strong></td>
-    <td align="center"><img src="assets/cross-preview.jpg" alt="Escena de Venecia en español de Cross Edition" width="100%"><br><strong>Cross Edition</strong></td>
+    <th width="50%">Narikiri Dungeon X · v0.6</th>
+    <th width="50%">Cross Edition · v0.5</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/capturas/narikiri-v06-titulo.png"><img src="assets/capturas/narikiri-v06-titulo.png" width="480" alt="Menú de inicio de Narikiri Dungeon X v0.6"></a><br><strong>Menú de inicio</strong></td>
+    <td align="center"><a href="assets/capturas/cross-v05-titulo-ampliado.jpg"><img src="assets/capturas/cross-v05-titulo.png" width="480" alt="Menú de inicio de Cross Edition v0.5"></a><br><strong>Menú de inicio</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/capturas/narikiri-v06-menu.png"><img src="assets/capturas/narikiri-v06-menu.png" width="480" alt="Menú principal y personajes de Narikiri Dungeon X"></a><br><strong>Menú de personajes</strong></td>
+    <td align="center"><a href="assets/capturas/cross-v05-opciones.png"><img src="assets/capturas/cross-v05-opciones.png" width="480" alt="Menú de opciones de Cross Edition"></a><br><strong>Opciones</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/capturas/narikiri-v06-objetos.png"><img src="assets/capturas/narikiri-v06-objetos.png" width="480" alt="Inventario de objetos de Narikiri Dungeon X"></a><br><strong>Inventario de objetos</strong></td>
+    <td align="center"><a href="assets/capturas/cross-v05-sonido.png"><img src="assets/capturas/cross-v05-sonido.png" width="480" alt="Modo de sonido de Cross Edition"></a><br><strong>Modo de sonido</strong></td>
   </tr>
 </table>
-</details>
 
 ---
 
@@ -67,9 +97,9 @@ Aplicá los parches con la herramienta propia del estudio. Es ligera, funciona s
 
 ### Instalar en tres pasos
 
-1. Descargá el parche de la edición que querés jugar.
-2. Seleccioná tu ISO japonesa limpia y el archivo xdelta en Exelink Parches.
-3. Aplicá y guardá una nueva ISO. Abrila en PSP o en tu emulador.
+1. Elegí el juego que querés: Narikiri o Cross Edition, y descargá únicamente su parche.
+2. Seleccioná **la ISO japonesa original de Narikiri Dungeon X (ULJS00293)** como archivo base y el xdelta elegido en Exelink Parches.
+3. Aplicá el parche y guardá la ISO resultante por separado. Si querés el otro juego, repetí el proceso desde la misma ISO japonesa limpia.
 
 [**Guía completa de instalación**](docs/INSTALACION.md) · [Huellas SHA-256 de las descargas](SHA256SUMS.txt)
 
