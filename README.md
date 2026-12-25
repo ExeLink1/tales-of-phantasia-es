@@ -68,23 +68,32 @@ Estos archivos son **parches xdelta**, no juegos completos. Cada resultado conse
 
 ## Capturas del juego
 
-Capturas reales de las versiones actuales: **Narikiri Dungeon X v0.6** y **Cross Edition v0.5**. Capturas tomadas directamente en PPSSPP de los menús en español.
+### Narikiri Dungeon X · v0.6
+
+<p align="center">
+  <a href="assets/capturas/narikiri-v06-combate.gif"><img src="assets/capturas/narikiri-v06-combate.gif" width="480" alt="Combate de Dio y Mell con el contador de golpes y el daño en español en Narikiri Dungeon X"></a>
+  <br><strong>Dio y Mell en combate</strong>
+</p>
+
+Capturas de la traducción en PPSSPP. Tocá una imagen para ampliarla.
 
 <table>
   <tr>
-    <th width="50%">Narikiri Dungeon X · v0.6</th>
-    <th width="50%">Cross Edition · v0.5</th>
+    <td align="center" width="50%"><a href="assets/capturas/narikiri-v06-inicio.webp"><img src="assets/capturas/narikiri-v06-inicio.webp" width="480" alt="Pantalla de inicio de Narikiri Dungeon X con «Presiona un botón» y el crédito de ExeLink Studio v0.6"></a><br><strong>Pantalla de título</strong></td>
+    <td align="center" width="50%"><a href="assets/capturas/narikiri-v06-personajes.webp"><img src="assets/capturas/narikiri-v06-personajes.webp" width="480" alt="Menú de Dio y Mell en la Casa de Etos con artes, equipo, objetos y trajes"></a><br><strong>Menú de personajes</strong></td>
   </tr>
   <tr>
-    <td align="center"><a href="assets/capturas/narikiri-v06-titulo.png"><img src="assets/capturas/narikiri-v06-titulo.png" width="480" alt="Menú de inicio de Narikiri Dungeon X v0.6"></a><br><strong>Menú de inicio</strong></td>
+    <td align="center" width="50%"><a href="assets/capturas/narikiri-v06-tienda.webp"><img src="assets/capturas/narikiri-v06-tienda.webp" width="480" alt="Compra de gel de manzana y descripción del objeto en el bazar"></a><br><strong>Tienda</strong></td>
+    <td align="center" width="50%"><a href="assets/capturas/narikiri-v06-resultados.webp"><img src="assets/capturas/narikiri-v06-resultados.webp" width="480" alt="Dio y Mell suben al nivel 2 y reciben experiencia, gald y un gel de manzana"></a><br><strong>Resultados del combate</strong></td>
+  </tr>
+</table>
+
+### Cross Edition · v0.5
+
+<table>
+  <tr>
     <td align="center"><a href="assets/capturas/cross-v05-titulo-ampliado.jpg"><img src="assets/capturas/cross-v05-titulo.png" width="480" alt="Menú de inicio de Cross Edition v0.5"></a><br><strong>Menú de inicio</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="assets/capturas/narikiri-v06-menu.png"><img src="assets/capturas/narikiri-v06-menu.png" width="480" alt="Menú principal y personajes de Narikiri Dungeon X"></a><br><strong>Menú de personajes</strong></td>
     <td align="center"><a href="assets/capturas/cross-v05-opciones.png"><img src="assets/capturas/cross-v05-opciones.png" width="480" alt="Menú de opciones de Cross Edition"></a><br><strong>Opciones</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="assets/capturas/narikiri-v06-objetos.png"><img src="assets/capturas/narikiri-v06-objetos.png" width="480" alt="Inventario de objetos de Narikiri Dungeon X"></a><br><strong>Inventario de objetos</strong></td>
     <td align="center"><a href="assets/capturas/cross-v05-sonido.png"><img src="assets/capturas/cross-v05-sonido.png" width="480" alt="Modo de sonido de Cross Edition"></a><br><strong>Modo de sonido</strong></td>
   </tr>
 </table>
