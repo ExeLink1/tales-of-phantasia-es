@@ -1,0 +1,107 @@
+/* El encuadre conserva la proporción del arte original y ambas caras. */
+.future .nd3 .poster{background:radial-gradient(ellipse at 82% 42%,#51334a 0,#133546 56%,var(--panel))}
+.future .nd3 .art{width:min(92%,31rem);height:auto;top:0;left:74%;translate:-45% 0;right:auto;mask-image:linear-gradient(180deg,#000 0%,#000 50%,transparent 73%)}
+.future .nd3 .poster::before{
+  background:
+    radial-gradient(ellipse 26% 34% at 47% 1%,var(--shade) 66%,transparent),
+    radial-gradient(ellipse 11% 20% at 100% 0%,#302635ee 20%,transparent),
+    linear-gradient(90deg,var(--shade) 32%,#123743ed 40%,transparent 57%)
+}
+.future .nd3 .poster:after{background:linear-gradient(0deg,var(--panel),transparent 32%)}
+.future .nd3 .game-title{text-shadow:0 2px 7px #071b2b,0 0 16px #0c243b}
+.future .nd3 .tags span{background:#0e2435ee}
+.future .nd3 .game-title p{max-width:max-content}
+.soon-tools .view-board{gap:.34rem}
+.soon-tools .view-board .ic{width:1.12rem}
+@container (max-width:24rem){
+  .soon-tools :is(.share-game,.promo,.view-board) .ic{display:none}
+  .soon-tools :is(.share-game,.promo,.view-board){font-size:.91rem}
+}
+@container (max-width:18rem){
+  .soon-tools :is(.share-game,.promo,.view-board){font-size:.875rem;letter-spacing:-.02em}
+}
+@media(max-width:940px) and (min-width:761px),(max-width:377px){
+  .future:not(.single) .soon-tools{display:grid;grid-template-columns:auto auto;justify-content:stretch;gap:0 .65rem}
+  .future .soon-tools .promo,.future .soon-tools .share-game{justify-content:center}
+  .future .soon-tools .view-board{grid-column:1/-1;justify-content:center;border-top:1px solid var(--edge)}
+  .future:not(.single) .soon-tools :is(.share-game,.promo,.view-board) .ic{display:inline-block}
+  .future .soon-tools{padding-bottom:.46rem}
+}
+@media(max-width:377px){
+  .future.single .soon-tools{display:grid;grid-template-columns:auto auto;gap:0 .65rem;justify-content:stretch}
+}
+@media(max-width:510px){
+  .future .nd3 .art{width:94%;top:5%;mask-image:linear-gradient(180deg,transparent,#000 11%,#000 51%,transparent 76%)}
+  .future .nd3 .game-title p{font-size:.9rem}
+}
+/* Versión del original junto al reporte */
+.game-info .report-bar{container-type:inline-size;gap:.4rem}
+.rom-link{display:inline-flex;align-items:center;justify-content:center;gap:.42rem;min-height:2.75rem;font-size:.93rem;line-height:1.3;font-weight:700;color:#e8e8ff}
+.rom-link .ic:last-child{width:1rem;height:1rem;transform:rotate(-90deg)}
+.rom-link:hover{color:white;text-decoration:underline;text-underline-offset:.22rem}
+.report-bar .rom-link{text-align:right}
+@container (max-width:22rem){
+  .report-bar .rom-link{max-width:8.6rem;font-size:.89rem;gap:.15rem}
+  .report-bar .soft-link{font-size:.91rem;gap:.29rem}
+  .report-bar .soft-link .ic{width:1.08rem}
+}
+@container (max-width:18.2rem){
+  .report-bar .soft-link .ic,.report-bar .rom-link .ic{display:none}
+  .report-bar .rom-link{max-width:7.2rem}
+  .report-bar .soft-link{max-width:7.2rem}
+}
+@container (max-width:15.1rem){
+  .report-bar .rom-link,.report-bar .soft-link{max-width:6.4rem;font-size:.88rem}
+}
+.feature-rom{color:#dfd6ff;font-size:1rem}
+.feature-rom+.feature-actions{margin-top:.65rem}
+.feature-links{column-gap:1.2rem}
+@media(max-width:1000px){.feature-links{column-gap:1rem}.feature-links .ic{display:none}}
+@media(max-width:475px){.feature-links{column-gap:.85rem}.feature-links :is(button,a){font-size:.89rem}.feature-rom{font-size:.94rem}}
+@media(max-width:405px){.feature-links :is(button,a){font-size:.87rem}.feature-links{column-gap:.7rem}}
+@media(max-width:378px){.feature-links{display:grid;grid-template-columns:repeat(2,1fr);gap:0 .5rem}.feature-links :is(button,a){justify-content:center}.released-cover .feature-links>button:last-child{grid-column:1/-1}}
+#rom-dialog{max-width:35rem}
+#rom-dialog .rom-context{color:var(--lavender);font-size:1rem;font-weight:700;margin-bottom:.4rem}
+#rom-details h3{font-size:1.25rem;line-height:1.35}
+.rom-data{padding:.4rem 1rem;background:#0c0b25;border:1px solid #403c65;border-radius:1rem;margin:1rem 0}
+.rom-data div{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.55rem 0}
+.rom-data div+div{border-top:1px solid #ffffff13}
+.rom-data dt{color:var(--sub);line-height:1.3}
+.rom-data dd{margin:0;font-weight:700;text-align:right;line-height:1.35}
+.rom-verify summary{font-size:1rem}
+.rom-verify [role="status"]{color:#a8f1d7}
+#rom-dialog .to-install{margin:1.3rem 0 .3rem;width:100%}
+#rom-dialog .hash code{min-width:0;overflow-wrap:anywhere}
+#report-guide{background:#251f48;border:1px solid #574887;border-radius:.85rem;padding:0 1rem;color:#e3d7ff}
+#report-guide summary{justify-content:flex-start;gap:.75rem;min-height:3.2rem;font-size:1rem;padding:.85rem 0}
+#report-guide summary .ic:last-child{margin-left:auto;width:1rem}
+#report-guide[open] summary .ic:first-child{transform:none}
+#report-guide[open] summary .ic:last-child{transform:rotate(180deg)}
+#report-guide p+p,#report-guide .report-methods{margin-top:.55rem}
+#report-guide .to-install{display:inline-block;margin-top:1rem;font-weight:700}
+#report-done{width:100%;margin-top:1rem}
+#foro .board-title .kicker{font-size:.77rem;letter-spacing:.06em}
+#instalacion .section-head{align-items:center;gap:1.4rem}
+#instalacion .install-intro h2{max-width:none}
+.install-intro p{color:var(--sub);font-size:1.075rem;line-height:1.55;max-width:38rem;margin-top:.72rem;text-wrap:pretty}
+#instalacion .platform{flex-shrink:0}
+#instalacion .platform button{min-height:2.8rem}
+#instalacion .steps .step h3{line-height:1.25}
+@media(max-width:1060px){
+  #instalacion .section-head{flex-direction:column;align-items:flex-start}
+  #instalacion .install-intro p{max-width:45rem}
+}
+@media(max-width:760px){
+  #instalacion .platform{display:grid;grid-template-columns:1fr 1fr 1.2fr}
+  #instalacion .platform button{padding:.55rem .3rem;font-size:.96rem}
+}
+@media(max-width:520px){
+  #instalacion .platform button{font-size:.93rem}
+  #instalacion .platform .ic{display:none}
+  .install-intro p{font-size:1.02rem}
+  #instalacion .step .btn{font-size:.95rem;padding:.66rem .85rem}
+  #report-guide{padding:0 .78rem}
+  #report-guide summary{gap:.45rem;font-size:.96rem}
+  #report-guide summary .ic:first-child{width:1.14rem}
+  #rom-dialog .hash{padding:.7rem;gap:.4rem}
+}
