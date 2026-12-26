@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="assets/hero-v06.jpg" alt="Exelink Studio · Tales of Phantasia en español · dos ediciones PSP" width="100%">
+  <a href="https://exelink1.github.io/tales-of-phantasia-es/"><img src="assets/hero-v06.jpg" alt="Exelink Studio · Tales of Phantasia en español · dos ediciones PSP" width="100%"></a>
 </p>
 
 <h1 align="center">Exelink Studio · Tales of Phantasia en español</h1>
 <p align="center">
   Descargá gratis los parches de traducción al español latino de <a href="#tales-of-phantasia-narikiri-dungeon-x-en-español"><strong>Narikiri Dungeon X</strong></a> y <a href="#tales-of-phantasia-cross-edition-en-español"><strong>Cross Edition</strong></a> para PSP y PPSSPP.<br>
   <em>Palabra por palabra. Partida por partida.</em>
+</p>
+<p align="center">
+  <a href="https://exelink1.github.io/tales-of-phantasia-es/"><strong>ENTRAR A LA WEB DE EXELINK STUDIO ↗</strong></a><br>
+  <a href="https://exelink1.github.io/tales-of-phantasia-es/narikiri-dungeon-x/">Narikiri Dungeon X</a> &nbsp;·&nbsp; <a href="https://exelink1.github.io/tales-of-phantasia-es/cross-edition/">Cross Edition</a> &nbsp;·&nbsp; <a href="https://exelink1.github.io/tales-of-phantasia-es/#proximos">Próximas traducciones</a>
 </p>
 <p align="center">
   <a href="#descargas"><strong>↓ DESCARGAS</strong></a> &nbsp;·&nbsp;
@@ -20,7 +24,7 @@
 
 ## Descargas
 
-¿Buscás la historia de **Dio y Mell**? Elegí **Narikiri Dungeon X v0.6**. Para jugar la aventura de **Cress y Mint** en su versión de PSP, elegí **Cross Edition v0.5**.
+¿Buscás la historia de **Dio y Mell**? Elegí **Narikiri Dungeon X v0.6**. Para jugar la aventura de **Cless y Mint** en su versión de PSP, elegí **Cross Edition v0.5**.
 
 ### Antes de empezar: una sola ISO original, dos juegos independientes
 
@@ -56,7 +60,7 @@ En **Narikiri Dungeon X (NDX)**, Dio y Mell cambian de traje para aprender habil
 
 [![Cross Edition — v0.5 disponible](assets/cross-feature.jpg)](https://github.com/ExeLink1/tales-of-phantasia-es/releases/tag/cross-v0.5)
 
-El disco japonés de Narikiri Dungeon X también incluye **Cross Edition**, la versión para PSP de la aventura original de Cress y sus compañeros. Con este parche podés iniciar Cross Edition directamente y jugar con los diálogos, menús y técnicas en español.
+El disco japonés de Narikiri Dungeon X también incluye **Cross Edition**, la versión para PSP de la aventura original de Cless y sus compañeros. Con este parche podés iniciar Cross Edition directamente y jugar con los diálogos, menús y técnicas en español.
 
 **En la v0.5** corregimos la sincronización del video de apertura y revisamos los recursos de combate. Esta versión incluye la corrección del bloqueo en la armería de Venecia y los cambios de HP y TP a PV y PT.
 
@@ -144,13 +148,15 @@ Las versiones v0.1–v0.4 registran la evolución del proyecto; Narikiri v0.6 y 
 
 ## Comunidad
 
+Para enviar capturas y comentarios en privado, abrí la ficha de [Narikiri Dungeon X](https://exelink1.github.io/tales-of-phantasia-es/narikiri-dungeon-x/) o [Cross Edition](https://exelink1.github.io/tales-of-phantasia-es/cross-edition/) y elegí **Reportar un error**. Para proponer otro juego, entrá en [Pedidos de traducción](https://exelink1.github.io/tales-of-phantasia-es/#pedidos).
+
 Si encontrás un error, contanos en qué parte del juego ocurre y qué pasos seguiste. Si es una frase que se puede mejorar, indicá quién la dice y en qué escena.
 
 **¿Tenés una partida guardada justo antes del error?** Adjuntala en formato ZIP al reporte y contanos qué hacer después de cargarla. Así podemos reproducir el problema y comprobar la corrección en esa misma escena.
 
 [Cómo encontrar y adjuntar tu partida](docs/INSTALACION.md#adjuntar-una-partida) · El archivo será público. Compartí solo esa partida, sin datos personales ni la ISO.
 
-[**Reportar un error**](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=reporte.yml) &nbsp;·&nbsp; [**Proponer una mejora**](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=sugerencia.yml)
+[**Abrir un reporte público en GitHub**](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=reporte.yml) &nbsp;·&nbsp; [**Proponer una mejora**](https://github.com/ExeLink1/tales-of-phantasia-es/issues/new?template=sugerencia.yml)
 
 ## Apoya Exelink Studio
 
